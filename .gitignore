@@ -1,0 +1,39 @@
+# --- Kompilierte Java-Dateien ---
+*.class
+bin/
+out/
+target/
+build/
+
+# --- BlueJ ---
+# .ctxt-Dateien erzeugt BlueJ beim Kompilieren neu.
+# package.bluej (das Klassendiagramm) wird bewusst NICHT ignoriert.
+*.ctxt
+bluej.pkh
+doc/
+
+# --- VS Code ---
+# settings.json wird gebraucht (bindet +libs/sas.jar ein), der Rest nicht.
+.vscode/*
+!.vscode/settings.json
+
+# --- IntelliJ / Eclipse (falls mal benutzt) ---
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# --- Java-Absturzprotokolle ---
+hs_err_pid*
+replay_pid*
+*.log
+
+# --- Betriebssystem ---
+.directory
+.DS_Store
+Thumbs.db
+*~
+
+# Hinweis: JAR-Dateien in +libs/ werden absichtlich mit committet,
+# damit das Projekt nach dem Klonen sofort laeuft.
